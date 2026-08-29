@@ -1,0 +1,30 @@
+[
+  {
+    "timestamp": "2026-08-29T16:32:22",
+    "agent_id": "churn-risk-agent",
+    "action": "send_email",
+    "confidence": 0.91,
+    "reviewer_id": "system",
+    "decision": "auto_approved",
+    "customer_id": "CUST002",
+    "reasoning": "Churn probability o muc trung binh (0.41), TOI 65,000,000 VND. Chi can chien dich retention email, khong can hanh dong tai chinh rui ro.",
+    "original_action": null,
+    "action_amount": 0.0,
+    "executed": true,
+    "route": "auto_execute"
+  },
+  {
+    "timestamp": "2026-08-29T16:32:22",
+    "agent_id": "churn-risk-agent",
+    "action": "increase_credit_limit",
+    "confidence": 0.96,
+    "reviewer_id": "operator_01",
+    "decision": "approve",
+    "customer_id": "CUST001",
+    "reasoning": "Churn probability cao (0.78) tren khach hang gia tri lon (TOI 180,000,000 VND, gan bo 54 thang). De xuat nang han muc them 50,000,000 VND de giu chan khach hang.",
+    "original_action": null,
+    "action_amount": 50000000.0,
+    "executed": true,
+    "route": "policy_override"
+  }
+]
